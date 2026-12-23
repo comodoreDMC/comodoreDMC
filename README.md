@@ -11,10 +11,9 @@
 
 ### 👋 Sobre mí
 
-- 🎮 Antes que nada, **gamer** — paso más tiempo jugando que programando
-- 🧪 De vez en cuando armo proyectos sencillos con HTML, CSS y JavaScript, por diversión y para aprender
-- 🧠 No me considero "developer", más bien alguien que le pica la curiosidad y prueba cosas
-- 🤝 Abierto a jugar, charlar o colaborar en proyectitos casuales
+- 🎮 juego juegitos de pc alv...
+- 🧪 avezez programo weas... nose por los loles
+- 🤝 elkekiera jugal pz noze
 
 ---
 
@@ -26,13 +25,13 @@
 <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" />
 <img src="https://img.shields.io/badge/PlayStation-003791?style=for-the-badge&logo=playstation&logoColor=white" />
 
-<sub>🏆 Colección de juegos y logros activa — siempre con algo nuevo instalado</sub>
+<sub>🏆 cosas</sub>
 
 </div>
 
 ---
 
-### 🛠️ Cosas con las que trasteo
+### 🛠️ me la paso pelotudeando con esto:
 
 <div align="center">
 
@@ -47,7 +46,7 @@
 
 ---
 
-### 🌐 Dónde encontrarme
+### 🌐 Dónde podez encontrarme guasho
 
 <div align="center">
 
@@ -65,7 +64,7 @@
 
 ---
 
-### 📊 Un poco de GitHub (por curiosidad, no por currículum)
+### 📊 stats pos nomas
 
 <div align="center">
 
@@ -80,6 +79,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer"/>
 
-<sub>✨ Gracias por pasarte por aquí ✨</sub>
+<sub>✌️❤️‍🩹</sub>
 
 </div>
