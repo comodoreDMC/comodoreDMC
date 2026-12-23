@@ -57,8 +57,8 @@
 <a href="https://guns.lol/comodore" target="_blank">
   <img src="https://img.shields.io/badge/guns.lol-comodore-ff4da6?style=for-the-badge&logo=linktree&logoColor=white" />
 </a>
-<a href="mailto:jamyova32@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-jamyova32-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:comodoredmc@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-comodoredmc-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
