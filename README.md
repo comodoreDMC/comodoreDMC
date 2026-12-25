@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hola,%20soy%20comodoreDMC&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Gamer%20%7C%20Proyectos%20por%20hobby&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2575FC&center=true&vCenter=true&width=600&lines=Jugando+casi+todos+los+d%C3%ADas;Trasteando+con+HTML%2C+CSS+%26+JS;Proyectitos+por+hobby%2C+sin+presi%C3%B3n" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2575FC&center=true&vCenter=true&width=600&lines=gei+el+que+lo+lea;Trasteando+con+HTML%2C+CSS+%26+JS;decoren+abendregen" alt="Typing SVG" />
 
 </div>
 
