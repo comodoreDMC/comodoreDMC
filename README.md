@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1b33,50:4b3869,100:b8a4e3&height=220&section=header&text=%20comodoreDMC&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=❤️‍🩹%20✌️%20🫩&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:140d10,50:5c273b,100:c96b8b&height=220&section=header&text=%20comodoreDMC&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=❤️‍🩹%20✌️%20🫩&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=B8A4E3&center=true&vCenter=true&width=600&lines=gei+el+que+lo+lea;terminen+orochi;decoren+abendregen" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C96B8B&center=true&vCenter=true&width=600&lines=gei+el+que+lo+lea;terminen+orochi;decoren+abendregen" alt="Typing SVG" />
 
 </div>
 
@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8a4e3,50:4b3869,100:1f1b33&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c96b8b,50:5c273b,100:140d10&height=120&section=footer"/>
 
 <sub>✌️❤️‍🩹</sub>
 
